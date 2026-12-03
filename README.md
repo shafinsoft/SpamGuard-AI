@@ -4,6 +4,10 @@
 
 \<p align="center">   \<strong>Classical NLP • Machine Learning • Streamlit\</strong> \</p>
 
+\<p align="center">   \<a href="[https://spamguard-ai-shafin.streamlit.app/](https://spamguard-ai-shafin.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Open_App-brightgreen?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Open_App-brightgreen?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit">   \<img src="[https://img.shields.io/badge/ML-Scikit--learn-orange?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/ML-Scikit--learn-orange?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"> \</p>
+
+**🌐 Live Application:** [https://spamguard-ai-shafin.streamlit.app/](https://spamguard-ai-shafin.streamlit.app/)
+
 SpamGuard AI is an intelligent spam detection web application that uses Classical Natural Language Processing (NLP) and Machine Learning to classify SMS messages and corporate emails as **Spam or Ham (Legitimate)**.
 
 The project investigates how different text preprocessing techniques, feature representations, and machine learning classifiers perform across two communication domains: short SMS messages and longer corporate emails.
@@ -161,23 +165,23 @@ The selected models achieved the following results on the test datasets:
 
 The following screenshots demonstrate the main application interfaces.
 
-### Overview Dashboard
+### 1. Overview Dashboard
 
 
 
-### SMS Spam Detection
+### 2. SMS Spam Detection
 
 
 
-### Corporate Email Detection
+### 3. Corporate Email Detection
 
 
 
-### Prediction History
+### 4. Prediction History
 
 
 
-### Model Performance
+### 5. Model Performance
 
 
 
@@ -306,7 +310,7 @@ This project explores:
 
 Computer Science & Engineering Student
 
-Interested in:
+**Areas of Interest**
 
 - Machine Learning
 - Data Science
@@ -315,10 +319,12 @@ Interested in:
 
 **GitHub:** [shafinsoft](https://github.com/shafinsoft)
 
+**Project Repository:** [SpamGuard AI](https://github.com/shafinsoft/SpamGuard-AI)
+
+**Live Demo:** [Try SpamGuard AI](https://spamguard-ai-shafin.streamlit.app/)
+
 ---
 
-\<p align="center">
-&#x20; \<strong>SpamGuard AI — Making Digital Communication Safer with Classical NLP.\</strong>
-\</p>
+\<p align="center">   \<strong>SpamGuard AI — Making Digital Communication Safer with Classical NLP.\</strong> \</p>
 
-⭐ If you find this project useful, consider giving the repository a star!
+\<p align="center">   ⭐ If you find this project useful, consider giving the repository a star! \</p>
