@@ -2,9 +2,7 @@
 
 ### AI-Powered SMS & Corporate Email Spam Detection System
 
-\<p align="center">   \<strong>Classical NLP • Machine Learning • Streamlit\</strong> \</p>
 
-\<p align="center">   \<a href="[https://spamguard-ai-shafin.streamlit.app/](https://spamguard-ai-shafin.streamlit.app/)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-Open_App-brightgreen?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-Open_App-brightgreen?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit">   \<img src="[https://img.shields.io/badge/ML-Scikit--learn-orange?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/ML-Scikit--learn-orange?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"> \</p>
 
 **🌐 Live Application:** [https://spamguard-ai-shafin.streamlit.app/](https://spamguard-ai-shafin.streamlit.app/)
 
